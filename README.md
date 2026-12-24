@@ -3,13 +3,14 @@
 I read the source code of open-source projects, look for security bugs, report them privately, and help maintainers fix them.
 
 <!-- DISCLOSURES:START -->
-![Reported](https://img.shields.io/badge/coordinated_disclosures-30-blueviolet?style=flat-square)
-![Public](https://img.shields.io/badge/public_%2F_fixed-14-brightgreen?style=flat-square)
+![Reported](https://img.shields.io/badge/coordinated_disclosures-40-blueviolet?style=flat-square)
+![Public](https://img.shields.io/badge/public_%2F_fixed-15-brightgreen?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-self--hosted_web_apps-informational?style=flat-square)
 
 | Project | Vulnerability | Severity | Status | Reference |
 | :-- | :-- | :-: | :-: | :-- |
 | [little-backup-box](https://github.com/outdoorbits/little-backup-box) | Unauthenticated OS command injection <sub>CWE-78/306</sub> | ![Critical 9.8](https://img.shields.io/badge/Critical_9.8-red?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/outdoorbits/little-backup-box/security/advisories/GHSA-gfmm-f56r-hjw7) |
+| [VoiceHub](https://github.com/laoshuikaixue/VoiceHub) | Percent-encoded letter in the path skips the sign-in check <sub>CWE-288</sub> | ![Critical 9.8](https://img.shields.io/badge/Critical_9.8-red?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/laoshuikaixue/VoiceHub/security/advisories/GHSA-2579-c5vf-39ff) |
 | [kener](https://github.com/rajnandan1/kener) | Subscriber token accepted as admin session <sub>CWE-287/863</sub> | ![High 8.1](https://img.shields.io/badge/High_8.1-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/rajnandan1/kener/security/advisories/GHSA-84qw-6872-5648) |
 | [AiDex](https://github.com/CSCSoftware/AiDex) | OS command injection <sub>CWE-78</sub> | ![High 7.8](https://img.shields.io/badge/High_7.8-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/CSCSoftware/AiDex/security/advisories/GHSA-xwqr-wrm9-h3jx) |
 | [McRogueFace](https://github.com/jmccardle/McRogueFace) | LDtk auto-rule larger than its pattern causes a heap buffer overflow write <sub>CWE-787</sub> | ![High 7.8](https://img.shields.io/badge/High_7.8-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/jmccardle/McRogueFace/security/advisories/GHSA-mwr3-cvg7-pgcm) |
