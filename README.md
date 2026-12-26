@@ -3,14 +3,16 @@
 I read the source code of open-source projects, look for security bugs, report them privately, and help maintainers fix them.
 
 <!-- DISCLOSURES:START -->
-![Reported](https://img.shields.io/badge/coordinated_disclosures-53-blueviolet?style=flat-square)
-![Public](https://img.shields.io/badge/public_%2F_fixed-16-brightgreen?style=flat-square)
+![Public advisories](https://img.shields.io/badge/public_advisories-18-brightgreen?style=flat-square)
+![CVEs](https://img.shields.io/badge/CVEs-5-blueviolet?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-self--hosted_web_apps-informational?style=flat-square)
 
 | Project | Vulnerability | Severity | Status | Reference |
 | :-- | :-- | :-: | :-: | :-- |
 | [little-backup-box](https://github.com/outdoorbits/little-backup-box) | Unauthenticated OS command injection <sub>CWE-78/306</sub> | ![Critical 9.8](https://img.shields.io/badge/Critical_9.8-red?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/outdoorbits/little-backup-box/security/advisories/GHSA-gfmm-f56r-hjw7) |
 | [VoiceHub](https://github.com/laoshuikaixue/VoiceHub) | Percent-encoded letter in the path skips the sign-in check <sub>CWE-288</sub> | ![Critical 9.8](https://img.shields.io/badge/Critical_9.8-red?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/laoshuikaixue/VoiceHub/security/advisories/GHSA-2579-c5vf-39ff) |
+| [Volumio](https://github.com/volumio/volumio3-backend) | Unauthenticated OS command injection via Socket.IO callMethod <sub>CWE-78</sub> | ![Critical 9.8](https://img.shields.io/badge/Critical_9.8-red?style=flat-square) | ![fixed](https://img.shields.io/badge/fixed_%C2%B7_CVE--2026--160415-brightgreen?style=flat-square) | [CVE ↗](https://www.vulncheck.com/advisories/volumio-before-4.264-unauthenticated-os-command-injection-via-socket-io-callmethod) |
+| [Kan](https://github.com/kanbn/kan) | Workspace admin takeover via memberPublicId in the invite callbackURL <sub>CWE-639</sub> | ![High 8.3](https://img.shields.io/badge/High_8.3-orange?style=flat-square) | ![fixed](https://img.shields.io/badge/fixed_%C2%B7_CVE--2026--160412-brightgreen?style=flat-square) | [CVE ↗](https://www.vulncheck.com/advisories/kan-before-0.9.0-workspace-admin-takeover-via-memberpublicid-in-invite-callbackurl) |
 | [kener](https://github.com/rajnandan1/kener) | Subscriber token accepted as admin session <sub>CWE-287/863</sub> | ![High 8.1](https://img.shields.io/badge/High_8.1-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/rajnandan1/kener/security/advisories/GHSA-84qw-6872-5648) |
 | [AiDex](https://github.com/CSCSoftware/AiDex) | OS command injection <sub>CWE-78</sub> | ![High 7.8](https://img.shields.io/badge/High_7.8-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/CSCSoftware/AiDex/security/advisories/GHSA-xwqr-wrm9-h3jx) |
 | [McRogueFace](https://github.com/jmccardle/McRogueFace) | LDtk auto-rule larger than its pattern causes a heap buffer overflow write <sub>CWE-787</sub> | ![High 7.8](https://img.shields.io/badge/High_7.8-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/jmccardle/McRogueFace/security/advisories/GHSA-mwr3-cvg7-pgcm) |
@@ -23,12 +25,12 @@ I read the source code of open-source projects, look for security bugs, report t
 | [antipode](https://github.com/eliorpom-cmd/antipode) | Symlinked .claude folder gets past the agent config checks <sub>CWE-184</sub> | ![Medium 4.6](https://img.shields.io/badge/Medium_4.6-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/eliorpom-cmd/antipode/security/advisories/GHSA-f8wv-jgjq-7p33) |
 | [antipode](https://github.com/eliorpom-cmd/antipode) | Preflight misses agent config on the fork's default branch <sub>CWE-1023</sub> | ![Medium 4.6](https://img.shields.io/badge/Medium_4.6-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/eliorpom-cmd/antipode/security/advisories/GHSA-4vq4-vmqp-75qj) |
 | [McRogueFace](https://github.com/jmccardle/McRogueFace) | Tiled map with fewer tiles than width\*height causes a heap read past the tile buffer <sub>CWE-125</sub> | ![Medium 4.4](https://img.shields.io/badge/Medium_4.4-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/jmccardle/McRogueFace/security/advisories/GHSA-cm8r-gfpv-mgfp) |
-| [antipode](https://github.com/eliorpom-cmd/antipode) | Unknown slash commands block later bot commands <sub>CWE-410</sub> | ![Medium 4.3](https://img.shields.io/badge/Medium_4.3-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_no_CVE-blue?style=flat-square) | [Advisory ↗](https://github.com/eliorpom-cmd/antipode/security/advisories/GHSA-4c2q-9985-9rhg) |
+| [antipode](https://github.com/eliorpom-cmd/antipode) | Unknown slash commands block later bot commands <sub>CWE-410</sub> | ![Medium 4.3](https://img.shields.io/badge/Medium_4.3-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/eliorpom-cmd/antipode/security/advisories/GHSA-4c2q-9985-9rhg) |
 | [McRogueFace](https://github.com/jmccardle/McRogueFace) | Game API server answers any web origin, so another site can read and drive a running game <sub>CWE-942</sub> | ![Medium 4.2](https://img.shields.io/badge/Medium_4.2-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/jmccardle/McRogueFace/security/advisories/GHSA-3pp4-r3c8-pjvc) |
 
 <sub>More reports are in coordinated disclosure right now. They show up here once a fix is out. Thanks to every maintainer who took the time to look into a report and ship a fix. 💚</sub>
 
-🏡 More on how I work and what I hold to: **[0w30.uk/research ↗](https://0w30.uk/research)**
+🏡 More on how I work and what I hold to: **[0w30.uk ↗](https://0w30.uk)**
 <!-- DISCLOSURES:END -->
 
 <details>
@@ -38,8 +40,8 @@ I read the source code of open-source projects, look for security bugs, report t
 - I report privately: through GitHub's private vulnerability reporting where it's enabled, otherwise by e-mail to the maintainers.
 - I only test on my own local setups, never on other people's live systems.
 - Every report comes with steps you can reproduce in a few minutes, and I offer a fix or test your patch if you like.
-- I use AI tools to help me read code and write. Every finding is reproduced by me before I report it.
-- Maintainers get time to fix things before anything goes public, usually 90 days.
+- I use AI tools to help me read code, test and write. Every finding is reproduced in a local lab before I report it.
+- Maintainers hear from me first. If I get no answer, I ask a CVE authority such as VulnCheck to coordinate, and they decide when a record goes public.
 
 </details>
 

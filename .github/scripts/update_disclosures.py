@@ -22,7 +22,7 @@ FOCUS_BADGE = "![Focus](https://img.shields.io/badge/focus-self--hosted_web_apps
 FOOTER = (
     "<sub>More reports are in coordinated disclosure right now. They show up here once a fix is out. "
     "Thanks to every maintainer who took the time to look into a report and ship a fix. 💚</sub>\n\n"
-    "🏡 More on how I work and what I hold to: **[0w30.uk/research ↗](https://0w30.uk/research)**"
+    "🏡 More on how I work and what I hold to: **[0w30.uk ↗](https://0w30.uk)**"
 )
 
 
@@ -63,11 +63,11 @@ def tone(value, colours, field):
 def render(rows, stats):
     if not isinstance(rows, list) or not rows:
         raise ValueError("disclosures.json: expected a non-empty list")
-    if not isinstance(stats.get("reported"), int):
-        raise ValueError("stats.json: 'reported' must be an integer")
+    if type(stats.get("cves")) is not int:
+        raise ValueError("stats.json: 'cves' must be an integer")
     lines = [
-        f"![Reported](https://img.shields.io/badge/{badge_text('coordinated disclosures')}-{stats['reported']}-blueviolet?style=flat-square)",
-        f"![Public](https://img.shields.io/badge/{badge_text('public / fixed')}-{len(rows)}-brightgreen?style=flat-square)",
+        f"![Public advisories](https://img.shields.io/badge/{badge_text('public advisories')}-{len(rows)}-brightgreen?style=flat-square)",
+        f"![CVEs](https://img.shields.io/badge/{badge_text('CVEs')}-{stats['cves']}-blueviolet?style=flat-square)",
         FOCUS_BADGE,
         "",
         "| Project | Vulnerability | Severity | Status | Reference |",
@@ -116,10 +116,10 @@ def self_test():
         else:
             raise AssertionError(bad)
     row = {"project": "P", "repo": "https://r", "issue": "i", "cwe": "CWE-1", "severity": "Low", "status": "pending", "link": "https://l"}
-    assert "lightgrey" in render([row], {"reported": 1})
+    assert "lightgrey" in render([row], {"cves": 1})
     for broken in ([], [dict(row, severity="Spicy")], [dict(row, link="")]):
         try:
-            render(broken, {"reported": 1})
+            render(broken, {"cves": 1})
         except ValueError:
             pass
         else:
