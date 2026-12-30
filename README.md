@@ -3,8 +3,8 @@
 I read the source code of open-source projects, look for security bugs, report them privately, and help maintainers fix them.
 
 <!-- DISCLOSURES:START -->
-![Public advisories](https://img.shields.io/badge/public_advisories-20-brightgreen?style=flat-square)
-![CVEs](https://img.shields.io/badge/CVEs-5-blueviolet?style=flat-square)
+![Public advisories](https://img.shields.io/badge/public_advisories-21-brightgreen?style=flat-square)
+![CVEs](https://img.shields.io/badge/CVEs-6-blueviolet?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-self--hosted_web_apps-informational?style=flat-square)
 
 | Project | Vulnerability | Severity | Status | Reference |
@@ -20,6 +20,7 @@ I read the source code of open-source projects, look for security bugs, report t
 | [Databasus](https://github.com/databasus/databasus) | MySQL/MariaDB restore runs client commands from the stored backup <sub>CWE-78/345</sub> | ![High 7.2](https://img.shields.io/badge/High_7.2-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/databasus/databasus/security/advisories/GHSA-97fw-79v7-567r) |
 | [Posta](https://github.com/goposta/posta) | Demoted or deleted admin keeps the admin API for up to 24 hours <sub>CWE-613/863</sub> | ![High 7.2](https://img.shields.io/badge/High_7.2-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/goposta/posta/security/advisories/GHSA-3mmm-vg9c-9v84) |
 | [filex](https://github.com/BRF-Tech/filex) | User becomes admin by entering an SSO admin's email address in the own profile <sub>CWE-287/269</sub> | ![High 7.1](https://img.shields.io/badge/High_7.1-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/BRF-Tech/filex/security/advisories/GHSA-qc5c-w2ff-j88w) |
+| [MailFlow](https://github.com/maathimself/mailflow) | Invited user becomes admin by registering with an SSO admin's address <sub>CWE-269/287</sub> | ![High 7.1](https://img.shields.io/badge/High_7.1-orange?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE--2026--161882-blue?style=flat-square) | [CVE ↗](https://www.vulncheck.com/advisories/mailflow-before-4.8.1-privilege-escalation-via-sso-first-sign-in-account-linking) |
 | [zip-lib](https://github.com/fpsqdb/zip-lib) | Path traversal in extract() via symlink chain <sub>CWE-22/59</sub> | ![Medium 6.5](https://img.shields.io/badge/Medium_6.5-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/fpsqdb/zip-lib/security/advisories/GHSA-qmrc-492f-w892) |
 | [FS PBX](https://github.com/nemerald-voip/fspbx) | Unauthenticated file write (Polycom log upload) <sub>CWE-306</sub> | ![Medium 6.5](https://img.shields.io/badge/Medium_6.5-yellow?style=flat-square) | ![fixed](https://img.shields.io/badge/fixed_%C2%B7_CVE--2026--149678-brightgreen?style=flat-square) | [CVE ↗](https://www.cve.org/CVERecord?id=CVE-2026-149678) |
 | [kener](https://github.com/rajnandan1/kener) | OTP verification bypass via null comparison <sub>CWE-287</sub> | ![Medium 6.5](https://img.shields.io/badge/Medium_6.5-yellow?style=flat-square) | ![published](https://img.shields.io/badge/published_%C2%B7_CVE_pending-blue?style=flat-square) | [Advisory ↗](https://github.com/rajnandan1/kener/security/advisories/GHSA-w3gv-45f5-h536) |
